@@ -24,3 +24,21 @@ Before you can build ICR solution, you must install and configure the following 
 
 * Visual Studio Code: As a project editor tool, accessible for download at https://code.visualstudio.com/download.
 
+# Application deployment
+Once you cloned the source code repository, you will need to install the database.
+
+## Database schema installation
+Install the database dump in the [https://github.com/benamrou/controlRoom/tree/master/deployment/database](Database dump folder). Reminder on the process for database dump import
+
+1. Create the user:
+`create user <username> identified by <password> default tablespace <tablespacename> quota unlimited on <tablespacename>;`
+2. Grant the rights:
+`grant connect, create session, imp_full_database to <username>;`
+3. Start the import with imp:
+`imp <username>/<password>@<hostname> file=<filename>.dmp log=<filename>.log full=y;`
+
+## Application server configuration
+Configure link Application Server - Database
+
+## Application client configuration
+Configure link Application Client - Application Server
