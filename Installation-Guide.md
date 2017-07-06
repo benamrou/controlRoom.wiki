@@ -28,7 +28,9 @@ Before you can build ICR solution, you must install and configure the following 
 Once you cloned the source code repository, you will need to install the database.
 
 ## Database schema installation
-Install the database dump in the [https://github.com/benamrou/controlRoom/tree/master/deployment/database](Database dump folder). Reminder on the process for database dump import
+Install the database dump in the 
+[https://github.com/benamrou/controlRoom/tree/master/deployment/database](Database dump folder).
+Reminder on the process for database dump import
 
 1. Create the user:
 `create user <username> identified by <password> default tablespace <tablespacename> quota unlimited on <tablespacename>;`
