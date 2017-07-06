@@ -38,7 +38,7 @@ Install the database dump in the [Database dump folder](https://github.com/benam
 `imp <username>/<password>@<hostname> file=<filename>.dmp log=<filename>.log full=y;`
 
 ## Application server configuration
-Configure link Application Server - Database
+TO-DO (documentation coming soon) - Configure link Application Server - Database 
 
 ## Application client configuration
-Configure link Application Client - Application Server
+TO-DO (documentation coming soon) -Configure link Application Client - Application Server
